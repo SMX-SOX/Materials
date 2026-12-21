@@ -2,7 +2,7 @@
 
 RA3. Realitza tasques de gestió sobre dominis identificant necessitats i aplicant eines d'administració de dominis.
 
-Durada prevista: 4 hores
+Durada prevista: 2 hores
 
 ## Concepte de directori actiu
 
