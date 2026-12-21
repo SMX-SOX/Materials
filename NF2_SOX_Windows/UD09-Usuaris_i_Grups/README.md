@@ -1,4 +1,4 @@
-# UD9. Estructura del directori actiu i gestió d'usuaris i grups
+# UD9. Estructura del directori actiu
 
 RA2. Gestiona usuaris i grups de sistemes operatius en xarxa, interpretant especificacions i aplicant eines del sistema.
 
