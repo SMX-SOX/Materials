@@ -166,6 +166,50 @@ Doncs bé, Microsoft ens ofereix una sèrie d'eines gràfiques i de línia de co
 
 - PowerShell: és una eina de línia de comandes que permet administrar el directori actiu mitjançant cmdlets específics. És molt potent i permet automatitzar tasques d'administració. Recordeu que hi ha la possibilitat d'instal·lar el Server sense entorn gràfic, en aquests casos, PowerShell és l'única eina disponible per administrar el directori actiu.
 
-Ja podem apagar el nostre servidor, quan ho feu, al seleccionar "Shut down" us demanarà el motiu de l'apagat, us pot semblar estrany, però un servidor és una peça fonamental del sistema i cal tenir un registre de les accions que es fan sobre ell. Per tant, cal indicar el motiu de l'apagat, com per exemple "Manteniment".
+## Unitats organitzatives (OU)
 
-![Apagat del servidor](./img/desplegament_ad_26.png)
+És un tipus especial d'objecte dins un directori. Són contenidors on ubicar la resta d'objectes del directori, com ara usuaris, grups, equips i altres unitats organitzatives. Les unitats organitzatives ens permeten organitzar els nostres usuaris i grups de manera jeràrquica, facilitant la gestió i aplicació de polítiques. Només poden contenir objectes del mateix domini.
+
+I quina és la seva utilitat?
+
+- En primer lloc, ens permeten organitzar els nostres usuaris i grups de manera jeràrquica, facilitant la gestió i aplicació de polítiques.
+- Permeten aplicar polítiques de grup (GPO) a un conjunt d'usuaris o equips dins d'una unitat organitzativa específica.
+- Faciliten la delegació de permisos d'administració a usuaris específics, permetent que només tinguin accés a gestionar els objectes dins d'aquesta unitat organitzativa.
+
+Per tant, el primer pas abans de crear cap altre objecte és definir la nostra estructura d'unitats organitzatives. Això definirà l'estructura del domini.
+
+### Estratègies d'organització
+
+En general es recomana que l'estrctura del domini sigui un mirall de l'estructura de l'organització. Així podem pensar en diversos models:
+
+- **model geogràfic**: si l'organització té diverses seus, podem crear una unitat organitzativa per a cada seu.
+
+- **model departamental**: si l'organització té diversos departaments, podem crear una unitat organitzativa per a cada departament.
+
+- **model mixt**: podem combinar els models anteriors, creant unitats organitzatives per a cada seu i dins de cada seu, unitats organitzatives per a cada departament.
+
+Cal evitar en qualsevol cas crear unitats organitzatives innecessàries, ja que això pot complicar la gestió del directori.
+
+A part d'aquest model hi ha una sèrie de bones pràctiques a aplicar:
+
+- Separar usuaris i equips en unitats organitzatives diferents.
+- Evitar usar els contenidors per defecte (com ara "Users" i "Computers") per ubicar els nostres objectes, ja que no permeten aplicar polítiques de grup ni delegar permisos d'administració.
+
+Un exemple d'estructura jeràrquica d'unitats organitzatives podria ser el següent:
+
+```mermaid
+graph TD
+    A[waytoit.test] --> B[Barcelona]
+    A --> C[London]
+    A --> D[Grups]
+    B --> E[Usuaris]
+    B --> F[Equips]
+    C --> G[Usuaris]
+    C --> H[Equips]
+```
+
+És habitual que els grups siguin comuns entre diferents unitats organitzatives, ja que els grups són utilitzats per a la gestió de permisos i polítiques de seguretat. Per tant, és recomanable crear una unitat organitzativa específica per als grups, que estigui fora de l'estructura jeràrquica definida, per exemple, per seus operatives.
+
+## Enllaços d'interès
+
+- [Caurcy, I. Mastering Organizational Units (OUs) in Windows Server: Structure, Strategy & Best Practices](https://medium.com/@ihouelecaurcy/mastering-organizational-units-ous-in-windows-server-structure-strategy-best-practices-94bd74f4a22c)

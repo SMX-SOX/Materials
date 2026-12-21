@@ -55,3 +55,7 @@ Un cop acabat el procés d'instal·lació, el sistema es reiniciarà automàtica
 Abans de començar a configurar el servidor, procedirem a **pausar les actualitzacions** perquè sinó ens començarà a descarregar actualitzacions i això farà que el procés d'instal·lació de rols i característiques sigui molt més lent. Per fer-ho, anirem a **Settings > Update & Security > Windows Update** i pausarem el màxim temps que ens permeti.
 
 ![Pausar actualitzacions](./img/instalacio_windows_5.png)
+
+Ja podem apagar el nostre servidor, quan ho feu, al seleccionar "Shut down" us demanarà el motiu de l'apagat, us pot semblar estrany, però un servidor és una peça fonamental del sistema i cal tenir un registre de les accions que es fan sobre ell. Per tant, cal indicar el motiu de l'apagat, com per exemple "Manteniment".
+
+![Apagat del servidor](./img/desplegament_ad_26.png)
