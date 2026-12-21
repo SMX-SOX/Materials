@@ -166,8 +166,10 @@ Doncs bé, Microsoft ens ofereix una sèrie d'eines gràfiques i de línia de co
 
 - PowerShell: és una eina de línia de comandes que permet administrar el directori actiu mitjançant cmdlets específics. És molt potent i permet automatitzar tasques d'administració. Recordeu que hi ha la possibilitat d'instal·lar el Server sense entorn gràfic, en aquests casos, PowerShell és l'única eina disponible per administrar el directori actiu.
 
-
-
 ## Enllaços d'interès
 
-- 
+- P. Ruiz.  [6.2. Conceptos básicos en una estructura de Directorio Activo](https://somebooks.es/capitulo-3-dominios-en-windows-server-2012-r2/2/). SomeBooks.es, juliol 2025.
+
+- P. Ruiz.  [Instalar un dominio desde la interfaz gráfica de Windows Server 2025 (parte 1)](https://somebooks.es/instalar-un-dominio-desde-la-interfaz-grafica-de-windows-server-2025-parte-1/). SomeBooks.es, agost 2026.
+
+- P. Ruiz.  [Instalar un dominio desde la interfaz gráfica de Windows Server 2025 (parte 2)](https://somebooks.es/instalar-un-dominio-desde-la-interfaz-grafica-de-windows-server-2025-parte-2/). SomeBooks.es, setembre 2026.
