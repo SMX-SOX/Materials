@@ -12,7 +12,7 @@ Durada estimada: 58 hores
 2. [**UD8 - Directori Actiu**](./UD8-DirectoriActiu/README.md)
    - Configuració del directori actiu
 
-3. [**UD9 - Usuaris i Grups**](./UD9-Usuaris_i_Grups/README.md)
+3. [**UD9 - Estructura del Directori Actiu**](./UD9-Usuaris_i_Grups/README.md)
    - Gestió d'usuaris, grups i unitats organitzatives
 
 4. [**UD10 - Administració del Directori Actiu**](./UD10-Gestió_AD/README.md)
