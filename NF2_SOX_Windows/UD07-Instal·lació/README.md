@@ -23,7 +23,7 @@ A l'igual que a la instal·lació de l'Ubuntu Server, és molt important documen
 La configuració de la màquina virtual serà la següent:
 
 - RAM 8 GB.
-- Al processador seleccionar 2 cores.
+- Al processador seleccionar 4 cores.
 - Disc de 32 GB.
 - Targeta xarxa en mode xarxa NAT.
 - Seleccionarem la ISO dins l’opció de la unitat òptica i procedirem a iniciar la màquina.
